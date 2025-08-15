@@ -1,4 +1,4 @@
-package com.ming.study;
+package com.ming.study.annotation;
 
 import java.lang.annotation.*;
 

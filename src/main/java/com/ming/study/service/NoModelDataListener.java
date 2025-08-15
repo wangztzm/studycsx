@@ -8,7 +8,7 @@ import com.alibaba.fastjson.JSON;
 import com.alibaba.fastjson.JSONObject;
 import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;
 import com.google.common.collect.Lists;
-import com.ming.study.ComplaintNodePerson;
+import com.ming.study.dto.ComplaintNodePerson;
 import com.ming.study.entity.OmsComplaintNodeConfig;
 import com.ming.study.entity.UcenterUser;
 import com.ming.study.mapper.OmsComplaintNodeConfigMapper;

@@ -1,17 +1,15 @@
-package com.ming.study;
+package com.ming.study.aspect;
 
+import com.ming.study.annotation.BusinessNotificationAnnotation;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.*;
-import org.springframework.context.annotation.EnableAspectJAutoProxy;
-import org.springframework.core.Ordered;
-import org.springframework.core.annotation.Order;
 import org.springframework.stereotype.Component;
 
 @Aspect
 @Component
 public class LogAspect {
 
-    @Pointcut(value = "@annotation(com.ming.study.BusinessNotificationAnnotation)")
+    @Pointcut(value = "@annotation(com.ming.study.annotation.BusinessNotificationAnnotation)")
     public void businessNotificationAnnotation() {
     }
 

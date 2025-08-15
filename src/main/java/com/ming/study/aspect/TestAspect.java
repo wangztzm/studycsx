@@ -1,5 +1,6 @@
-package com.ming.study;
+package com.ming.study.aspect;
 
+import com.ming.study.annotation.BusinessNotificationAnnotation;
 import org.aspectj.lang.ProceedingJoinPoint;
 import org.aspectj.lang.annotation.*;
 import org.springframework.stereotype.Component;
@@ -7,7 +8,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class TestAspect {
 
-    @Pointcut(value = "@annotation(com.ming.study.BusinessNotificationTestAnnotation)")
+    @Pointcut(value = "@annotation(com.ming.study.annotation.BusinessNotificationTestAnnotation)")
     public void businessNotificationTestAnnotation() {
     }
 

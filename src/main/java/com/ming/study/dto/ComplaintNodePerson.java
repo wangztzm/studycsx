@@ -1,4 +1,4 @@
-package com.ming.study;
+package com.ming.study.dto;
 
 import lombok.Data;
 

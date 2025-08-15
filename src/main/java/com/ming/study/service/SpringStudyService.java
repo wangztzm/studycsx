@@ -1,7 +1,7 @@
 package com.ming.study.service;
 
-import com.ming.study.A;
-import com.ming.study.IA;
+import com.ming.study.dto.A;
+import com.ming.study.dto.IA;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.ConfigurableApplicationContext;
 import org.springframework.stereotype.Service;

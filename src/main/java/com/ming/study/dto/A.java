@@ -1,5 +1,6 @@
-package com.ming.study;
+package com.ming.study.dto;
 
+import com.ming.study.annotation.BusinessNotificationAnnotation;
 import lombok.Data;
 import org.springframework.stereotype.Component;
 
